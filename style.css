@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(63, 61, 61);
+}
+.container{
+    width: 300px;
+    height: 400px;
+    margin: 30px auto;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 15px 20px 50px rgb(234, 189, 77);
+}
+input{
+    width: 50%;
+    padding: 7px;
+}
+button{
+    background-color: rgb(234, 189, 77);
+    padding: 8px 10px;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: rgb(227, 164, 82);
+}
